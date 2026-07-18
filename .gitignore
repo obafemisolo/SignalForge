@@ -16,12 +16,13 @@ coverage/
 playwright-report/
 test-results/
 
-.env
-.env.*
 !.env.example
 
 *.log
 *.tsbuildinfo
 .DS_Store
 .idea/
-.vscode/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat

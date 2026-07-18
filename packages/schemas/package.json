@@ -13,7 +13,7 @@
     }
   },
   "scripts": {
-    "build": "tsc --project tsconfig.json"
+    "build": "node init && tsc --project tsconfig.json"
   },
   "dependencies": {
     "zod": "^3.25.64"
